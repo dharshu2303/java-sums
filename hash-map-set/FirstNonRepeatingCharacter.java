@@ -1,9 +1,8 @@
 import java.util.*;
-
 public class FirstNonRepeatingCharacter {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        HashMap<Character, Integer> map = new HashMap<>();
+       LinkedHashMap<Character, Integer> map = new LinkedHashMap<>();
         String word = sc.next();
         for (int i = 0; i < word.length(); i++) {
             char ch = word.charAt(i);
