@@ -1,5 +1,4 @@
 import java.util.*;
-
 public class LongestSubstringWithoutRepeating {
     public static int longestsub(String s) {
         int max = 0;
@@ -22,7 +21,6 @@ public class LongestSubstringWithoutRepeating {
         System.out.println(substr);
         return max;
     }
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String s = sc.next();
